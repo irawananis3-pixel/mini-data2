@@ -9,8 +9,8 @@ one line, no trailing newline.
 import os
 
 SENTENCE = (
-    "I ran a deduplication pass on the variable names and proved they were "
-    "all the same variable, so now everything is data2."
+    "I renamed every variable data2 because grep kept returning all of "
+    "them anyway."
 )
 
 
